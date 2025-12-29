@@ -1,0 +1,165 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+/* PrimeReact input uniform overrides: stronger and more specific selectors
+   This set forces single-line controls (InputText, InputNumber, Dropdown)
+   to share the same visual height and vertical alignment while keeping
+   textarea multiline with a consistent min-height. */
+
+/* Base single-line controls */
+input.p-inputtext,
+.p-inputtext,
+.p-inputnumber .p-inputnumber-input,
+.p-inputnumber input,
+.p-dropdown,
+.p-dropdown .p-dropdown-label,
+.p-dropdown .p-dropdown-trigger,
+.p-autocomplete input {
+  height: 44px !important;
+  min-height: 44px !important;
+  box-sizing: border-box !important;
+  padding-top: 0.5rem !important;
+  padding-bottom: 0.5rem !important;
+  display: flex !important;
+  align-items: center !important;
+}
+
+/* Dropdown container & its trigger should grow to match height */
+.p-dropdown {
+  height: 44px !important;
+  min-height: 44px !important;
+  display: flex !important;
+  align-items: center !important;
+}
+
+.p-dropdown .p-dropdown-label {
+  height: 100% !important;
+  display: flex !important;
+  align-items: center !important;
+  padding: 0 0.5rem !important;
+}
+
+.p-dropdown .p-dropdown-trigger {
+  height: 100% !important;
+  display: flex !important;
+  align-items: center !important;
+  padding: 0 0.5rem !important;
+}
+
+/* Ensure InputNumber inner input matches size */
+.p-inputnumber .p-inputnumber-input {
+  height: 44px !important;
+  min-height: 44px !important;
+  line-height: 1 !important;
+  padding: 0 0.5rem !important;
+}
+
+/* Autocomplete / other inputs that render an input element */
+input.p-inputtext,
+.p-autocomplete input {
+  height: 44px !important;
+  padding-left: 0.75rem !important;
+}
+
+/* textarea keep multiple lines but have consistent min-height */
+.p-inputtextarea textarea {
+  min-height: 120px !important;
+  height: auto !important;
+  box-sizing: border-box !important;
+  padding: 0.75rem !important;
+}
+
+/* Small visual matching: border radius and font sizing consistency */
+.p-inputtext,
+.p-inputnumber .p-inputnumber-input,
+.p-dropdown {
+  border-radius: 6px !important;
+  font-size: 0.95rem !important;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+
+button:hover {
+  border-color: #646cff;
+}
+
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+
+  a:hover {
+    color: #747bff;
+  }
+
+  button {
+    background-color: #f9f9f9;
+  }
+}
+
+/* Responsive utilities */
+@media (max-width: 768px) {
+  .md\:block {
+    display: none !important;
+  }
+
+  .md\:flex {
+    display: none !important;
+  }
+
+  /* Hide navbar on mobile */
+  nav.surface-0 {
+    display: none !important;
+  }
+}

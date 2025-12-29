@@ -1,0 +1,9 @@
+/* Sao được chọn */
+.p-rating .p-rating-icon.pi.pi-star-fill {
+  color: #facc15 !important; /* vàng */
+}
+
+/* Sao chưa chọn */
+.p-rating .p-rating-icon.pi.pi-star {
+  color: #d1d5db !important; /* xám nhạt */
+}
